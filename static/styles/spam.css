@@ -1,0 +1,97 @@
+body {
+    background: linear-gradient(135deg, #0d47a1, #00acc1);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container.reduced-container {
+    width: 80%; /* Increased width */
+    max-width: 1000px;
+    background-color: #FFFFFF;
+    border-radius: 30px;
+    padding: 40px; /* Increased padding */
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+}
+
+.image-container img {
+    width: 80%; /* Reduced image width */
+    border-radius: 20px;
+    display: block;
+    margin: 0 auto;
+}
+
+.form-container {
+    flex: 1;
+}
+
+.form-container h2 {
+    color: #2C3E50;
+    font-weight: 700;
+    font-size: 28px;
+}
+
+.subtitle {
+    color: #546E7A;
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    font-weight: 600;
+    color: #455A64;
+}
+
+.form-control {
+    border-radius: 12px;
+    border: 1px solid #CFD8DC;
+}
+
+.btn-primary {
+    background-color: #1565c0;
+    border-radius: 12px;
+    padding: 12px 30px;
+    border: none;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #0d47a1;
+}
+
+#resultSection {
+    margin-top: 30px;
+    background-color: #E3F2FD;
+    padding: 30px; /* Expanded padding for wider look */
+    border-radius: 15px;
+    color: #2C3E50;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+    width: 100%; /* Full width of form container */
+}
+
+#resultSection p {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.explanation-box {
+    margin-top: 20px;
+    background-color: #F1F8E9;
+    border-left: 6px solid #8BC34A;
+    padding: 20px; /* Increased padding */
+    border-radius: 10px;
+    color: #33691E;
+    width: 100%;
+}
+
+.explanation-box h4 {
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.explanation-box p {
+    margin: 0;
+    font-size: 16px;
+}
